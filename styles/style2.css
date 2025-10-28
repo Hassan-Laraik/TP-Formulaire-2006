@@ -1,0 +1,46 @@
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+#container{
+  margin: auto;
+  width: 75%;
+  height: 100vh;
+
+}
+#entete{
+  height: 15vh;
+  width: 80%;
+  margin: auto;
+  background-color: rgb(38, 76, 140);
+  padding-top: 36px;
+}
+#entete h2{
+  width: 70%;
+  margin:  auto;
+  text-align: center;
+  color : white
+  
+}
+#espace{
+  height: 2vh;
+}
+#form-contact{
+  margin: auto;
+  background-color: rgb(38, 76, 140);
+  width: 75%;
+  height: 80vh;
+
+}
+
+#form-contact input , #form-contact textarea{
+  display: block;
+  
+  width: 50%;
+  margin: auto;
+  margin-top: 20px;
+}
+
